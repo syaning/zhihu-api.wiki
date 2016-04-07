@@ -9,6 +9,8 @@
 - Topic：话题相关，例如：获取话题结构、动态。
 - User：用户相关，例如：获取用户的回答、关注者。
 
+所有数据请求相关的接口，返回值均是一个[Promise](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Promise)对象。
+
 # 例子
 
 使用该项目需要用cookie来模拟登陆。
